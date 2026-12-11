@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper and this repository."
+title: "SQAC + NRSA: signal-quality-aware classification and energy-efficient fog scheduling for solar-powered nanosensor networks"
+authors:
+  - name: "Sneha"
+    affiliation: "Graphic Era (Deemed to be University), Dehradun, India"
+    email: "snehaji7456@gmail.com"
+  - family-names: "Singh"
+    given-names: "Prabh Deep"
+    affiliation: "Graphic Era (Deemed to be University), Dehradun, India"
+  - family-names: "Tripathi"
+    given-names: "Vikas"
+    affiliation: "Graphic Era (Deemed to be University), Dehradun, India"
+license: MIT
+date-released: "2026-12-11"
+repository-code: "https://github.com/<your-account>/sqac-nrsa-solar-agrifog"
+preferred-citation:
+  type: article
+  title: "Signal-Quality-Aware Classification and Energy-Efficient Fog Scheduling for Solar-Powered Nanosensor Networks in Smart Agriculture"
+  authors:
+    - name: "Sneha"
+    - family-names: "Singh"
+      given-names: "Prabh Deep"
+    - family-names: "Tripathi"
+      given-names: "Vikas"
+  journal: "Journal of Nano- and Electronic Physics"
+  year: 2026

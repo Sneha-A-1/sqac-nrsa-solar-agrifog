@@ -1,0 +1,4 @@
+noise_band,kalman_error_pct,sqac_error_pct,sqac_reduction_vs_kalman_pct
+high,9.51,7.75,18.55
+low,3.89,3.5,9.88
+medium,5.98,4.84,19.04
