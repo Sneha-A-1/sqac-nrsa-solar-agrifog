@@ -4,7 +4,7 @@ Reference implementation for the paper
 
 > Sneha, P. D. Singh and V. Tripathi, *Signal-Quality-Aware Classification and
 > Energy-Efficient Fog Scheduling for Solar-Powered Nanosensor Networks in Smart
-> Agriculture*, Journal of Nano- and Electronic Physics (submitted, 2026).
+> Agriculture*, Journal of Nano- and Electronic Physics.
 
 One command regenerates every table, figure and number quoted in the paper. It
 then checks each of them against the printed value.
